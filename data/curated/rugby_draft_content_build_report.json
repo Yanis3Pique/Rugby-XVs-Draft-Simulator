@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "schema_version": 1,
+  "content_version": "2026-09-28",
+  "inputs": {
+    "players_csv": "C:\\Users\\User1\\Documents\\ChatGPT\\Rugby Draft Simulator\\data\\curated\\master\\players_master_2026-09-28.csv",
+    "players_sha256": "42ddac3d9a4db3805daaaef697f6ccdfb3e419188034364bf33b81f82c2d70ba",
+    "coaches_csv": "C:\\Users\\User1\\Documents\\ChatGPT\\Rugby Draft Simulator\\data\\curated\\master\\coaches_master_2026-09-28.csv",
+    "coaches_sha256": "8eced6ee1c9c084012b1e8a7fecc8323bffd16f19b270af190755e9f9859dc6f"
+  },
+  "output_database": "C:\\Users\\User1\\Documents\\ChatGPT\\Rugby Draft Simulator\\data\\curated\\rugby_draft_content.sqlite",
+  "counts": {
+    "players": 9223,
+    "player_attribute_rows": 9223,
+    "player_position_rows": 16945,
+    "teams": 519,
+    "coach_people": 485,
+    "coach_assignments": 510
+  },
+  "formats": {
+    "players": {
+      "Sevens": 53,
+      "XV": 9170
+    },
+    "coach_assignments": {
+      "Sevens": 135,
+      "XV": 375
+    }
+  },
+  "attribute_range": {
+    "min": 17,
+    "max": 95
+  },
+  "frozen_ovr": {
+    "verified_unchanged": true,
+    "min": 50,
+    "max": 95
+  },
+  "foreign_key_errors": 0
+}

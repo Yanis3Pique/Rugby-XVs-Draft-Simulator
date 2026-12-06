@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "db": "C:\\Users\\User1\\Documents\\ChatGPT\\Rugby Draft Simulator\\data\\curated\\rugby_draft_content.sqlite",
+  "outputDirectory": "C:\\Users\\User1\\Documents\\ChatGPT\\Rugby Draft Simulator\\public\\data\\runtime",
+  "contentVersion": "2026-09-28",
+  "players": {
+    "xv-men": {
+      "total": 8113,
+      "draftEligible": 6920
+    },
+    "xv-women": {
+      "total": 1057,
+      "draftEligible": 804
+    },
+    "vii-men": {
+      "total": 53,
+      "draftEligible": 53
+    },
+    "vii-women": {
+      "total": 0,
+      "draftEligible": 0
+    }
+  },
+  "coaches": {
+    "xv-men": {
+      "total": 325,
+      "draftEligible": 323
+    },
+    "xv-women": {
+      "total": 50,
+      "draftEligible": 49
+    },
+    "vii-men": {
+      "total": 74,
+      "draftEligible": 74
+    },
+    "vii-women": {
+      "total": 61,
+      "draftEligible": 61
+    }
+  },
+  "genericPrimaryPositionsExcludedFromDraft": {
+    "Back Row": 212,
+    "Front Row": 632,
+    "Back": 241,
+    "Forward": 154,
+    "Centre": 207
+  },
+  "headlineVsArithmeticMeanAudit": {
+    "PAC": {
+      "meanAbsoluteDeltaVsLegacyCsv": 3.002,
+      "maxAbsoluteDeltaVsLegacyCsv": 12
+    },
+    "PAS": {
+      "meanAbsoluteDeltaVsLegacyCsv": 4.917,
+      "maxAbsoluteDeltaVsLegacyCsv": 10
+    },
+    "KIC": {
+      "meanAbsoluteDeltaVsLegacyCsv": 3.968,
+      "maxAbsoluteDeltaVsLegacyCsv": 8
+    },
+    "ATK": {
+      "meanAbsoluteDeltaVsLegacyCsv": 2.391,
+      "maxAbsoluteDeltaVsLegacyCsv": 7
+    },
+    "DEF": {
+      "meanAbsoluteDeltaVsLegacyCsv": 3.055,
+      "maxAbsoluteDeltaVsLegacyCsv": 10
+    },
+    "PHY": {
+      "meanAbsoluteDeltaVsLegacyCsv": 2.009,
+      "maxAbsoluteDeltaVsLegacyCsv": 6
+    },
+    "SET": {
+      "meanAbsoluteDeltaVsLegacyCsv": 4.516,
+      "maxAbsoluteDeltaVsLegacyCsv": 12
+    },
+    "TAC": {
+      "meanAbsoluteDeltaVsLegacyCsv": 3.503,
+      "maxAbsoluteDeltaVsLegacyCsv": 8
+    }
+  },
+  "files": {
+    "teams.json": {
+      "sha256": "70b5232f6322d1e03545d28cfe3a7e9cdfdb9d5cef0d8ae9dd24acee4a38e5ab",
+      "bytes": 71850
+    },
+    "players-xv-men.json": {
+      "sha256": "d7eb7ace3c6e3c07bfb872426649674ede73eb154a5327b0196865c9ab1dbabd",
+      "bytes": 12027972
+    },
+    "coaches-xv-men.json": {
+      "sha256": "fe8751e7df68a2104f3b80f1f1de2518bbb2780797b4408d47abafb417d53010",
+      "bytes": 181445
+    },
+    "players-xv-women.json": {
+      "sha256": "972f381f752ba2ef9696ca93372dff3120d67b8af7a798ca31ab2573184f23ac",
+      "bytes": 1553950
+    },
+    "coaches-xv-women.json": {
+      "sha256": "4d9f733044a8dceb75b38ccb1cbb434494d0496627a21fd0e4c4fe3ee0252cc9",
+      "bytes": 29843
+    },
+    "players-vii-men.json": {
+      "sha256": "23a5441061a7cb931801a824d763ce9e3692e25443c390d461008fba6079f973",
+      "bytes": 80164
+    },
+    "coaches-vii-men.json": {
+      "sha256": "9e7796b2de73caee4ed67c135d52233dbcb23953974416ac665396e6dbf57b07",
+      "bytes": 45943
+    },
+    "players-vii-women.json": {
+      "sha256": "71bae8bb20e9ccfa13b268a7a60c3b784318cfaff949732e235dea8066a4d5d9",
+      "bytes": 129
+    },
+    "coaches-vii-women.json": {
+      "sha256": "c0961857ea63ece86a96e16fb30eadf1eb59443dd942b771af05f09e9274a2a7",
+      "bytes": 39035
+    },
+    "manifest.json": {
+      "sha256": "b6fccf4bbeab13861c8200a767d1dd53fe1e3270fc56d2294b9c43e278ee370c",
+      "bytes": 996
+    }
+  },
+  "sourceHashes": {
+    "players": "42ddac3d9a4db3805daaaef697f6ccdfb3e419188034364bf33b81f82c2d70ba",
+    "coaches": "8eced6ee1c9c084012b1e8a7fecc8323bffd16f19b270af190755e9f9859dc6f"
+  },
+  "notes": [
+    "baseOvr is copied verbatim from canonical current_ovr and is never recalculated here.",
+    "Headline PAC/PAS/KIC/ATK/DEF/PHY/SET/TAC are copied from the reviewed master face ratings; the arithmetic means of the 41 attributes are retained only as an audit comparison.",
+    "Generic primary positions (Front Row, Back Row, Centre, Back, Forward) are exported but not made draft-eligible without a specific slot model.",
+    "Player population preserves the project's prior development mapping: calibration_pool=women -> women; calibration_pool=open -> men.",
+    "Women's Sevens player content remains empty in the current canonical master; no roles are fabricated."
+  ]
+}

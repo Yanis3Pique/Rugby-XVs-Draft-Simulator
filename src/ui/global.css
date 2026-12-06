@@ -1,0 +1,118 @@
+:root {
+  font-family: Inter, 'Segoe UI', Arial, sans-serif;
+  color: #eefbf4;
+  background: #07120f;
+  font-synthesis: none;
+  font-weight: 400;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select {
+  touch-action: manipulation;
+}
+
+button {
+  cursor: pointer;
+  min-height: 42px;
+  border: 1px solid #38584e;
+  border-radius: 5px;
+  color: #ecf9f1;
+  background: #19352c;
+  padding: 10px 15px;
+}
+
+button:hover:not(:disabled) {
+  border-color: #62de95;
+  background: #234c3c;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: .48;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #ccff64;
+  outline-offset: 4px;
+}
+
+input,
+select {
+  background: #10251d;
+  border: 1px solid #3d5b4c;
+  color: #f4fff7;
+  border-radius: 4px;
+  min-height: 43px;
+  padding: 10px 12px;
+  max-width: 100%;
+}
+
+input[type='file'] {
+  width: 100%;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.55;
+}
+
+a {
+  color: inherit;
+}
+
+small {
+  line-height: 1.45;
+}
+
+::selection {
+  background: #baff68;
+  color: #06120b;
+}
+
+dialog::backdrop {
+  background: #010b09d9;
+  backdrop-filter: blur(8px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
